@@ -1,0 +1,13 @@
+[package]
+name = "cal_draw"
+description = "Renders events and weather into a calendar image"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+embedded-graphics = "0.8.2"
+inky_draw = { path = "../inky_draw" }
+jiff = { version = "1.1.1", default-features = false, features = ["std"] }
+u8g2-fonts = "0.9.1"

@@ -1,0 +1,15 @@
+[package]
+name = "cal_data"
+description = "Reads the config file, and fetches the events and weather to draw"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+cal_draw = { path = "../cal_draw" }
+ical_fetch = { path = "../ical_fetch" }
+jiff = "1.1.1"
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
+weather_fetch = { path = "../weather_fetch" }

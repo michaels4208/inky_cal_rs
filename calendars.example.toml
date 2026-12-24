@@ -1,0 +1,32 @@
+# Copy this file to calendars.toml and add your details. Git ignores
+# calendars.toml, because anyone with a private iCal link can read the calendar.
+#
+# Colors: black, white, yellow, red, blue, green.
+
+[[calendar]]
+url = "https://example.com/family.ics"
+color = "blue"
+
+[[calendar]]
+url = "webcal://example.com/school.ics"
+color = "green"
+
+# Optional: show the weather from Open-Meteo. Coordinates are rounded to about
+# 1 km before they are sent. Units are fahrenheit (with mph and inches) or
+# celsius (with km/h, mm and cm).
+[weather]
+latitude = 40.71
+longitude = -74.01
+units = "fahrenheit"
+
+# Optional: change the layout. These are the defaults, except that leaving out
+# weeks shows the whole month.
+[display]
+# weeks = 4 # Show this many weeks (1 to 6), starting with the current one.
+# Start weeks on Monday instead of Sunday.
+monday_first = false
+# Show times like 14:30 instead of 2:30p.
+twenty_four_hour = false
+# Long events can use up to this many lines (1 to 6) if their day has room.
+# Events that span several days always use one.
+event_lines = 2

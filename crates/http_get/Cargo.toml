@@ -1,0 +1,11 @@
+[package]
+name = "http_get"
+description = "Downloads data over HTTPS for the fetch crates"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+rustls = { version = "0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+ureq = { version = "3.6.0", default-features = false, features = ["gzip", "rustls-no-provider", "rustls-webpki-roots"] }

@@ -1,0 +1,4 @@
+/target
+.DS_Store
+# Holds private calendar links.
+/calendars.toml

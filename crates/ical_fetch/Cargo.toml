@@ -1,0 +1,13 @@
+[package]
+name = "ical_fetch"
+description = "Fetches and localizes events from an iCal URL"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+chrono = { version = "0.4.46", default-features = false }
+http_get = { path = "../http_get" }
+jiff = "1.1.1"
+rrule = "0.14.0"

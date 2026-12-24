@@ -1,0 +1,17 @@
+# Updates the display once. inky_cal.timer runs this every hour.
+
+[Unit]
+Description=Update the Inky calendar display
+Wants=network-online.target
+After=network-online.target time-sync.target
+
+[Service]
+Type=oneshot
+# Passes the config on privately, so that only root can read the original.
+LoadCredential=calendars.toml:/etc/inky_cal/calendars.toml
+ExecStart=/usr/local/bin/inky_cal ${CREDENTIALS_DIRECTORY}/calendars.toml
+TimeoutStartSec=10min
+
+# Run as a temporary user that can only use the display.
+DynamicUser=yes
+SupplementaryGroups=spi gpio

@@ -1,0 +1,11 @@
+# Updates the display a minute after startup, and then every hour on the hour.
+
+[Unit]
+Description=Update the Inky calendar display every hour
+
+[Timer]
+OnBootSec=1min
+OnCalendar=hourly
+
+[Install]
+WantedBy=timers.target
